@@ -1,0 +1,28 @@
+{
+  "at": "2026-11-01T15:17:07.496543+08:00",
+  "checks": {
+    "version_v011": true,
+    "temporary_project_removed": true,
+    "docx_xlsx_txt": true,
+    "live_ai_four_findings": true,
+    "live_ai_one_new_fact": true,
+    "confirmed_note_persisted": true,
+    "json_report_v011": true,
+    "html_has_review_note": true,
+    "csv_has_review_note": true
+  },
+  "pass": true,
+  "live_ai_seconds": 1.22,
+  "ui_console_errors": 0,
+  "ui_console_warnings": 0,
+  "ui_capture_dimensions": {
+    "desktop_width": 1440,
+    "mobile_width": 390,
+    "mobile_scroll_width": 390
+  },
+  "python_tests": {
+    "passed": 31,
+    "seconds": 7.55
+  },
+  "csv_rows": 10
+}

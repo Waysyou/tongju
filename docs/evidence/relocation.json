@@ -1,0 +1,105 @@
+{
+  "result": "PASS",
+  "machine_scope": "当前同一台 Windows 电脑；中文及空格目录迁移；未测试其他电脑或迁移模型/GPU",
+  "archive_source": "dist/同据-v0.1.0-源码.zip",
+  "python_executable": "W:\\ccooddeexx\\tongju\\output\\relocation\\中文路径 独立部署\\同据-v0.1.0\\python\\python.exe",
+  "python_version": "3.13.5",
+  "server": "http://127.0.0.1:8793",
+  "data_directory": "W:\\ccooddeexx\\tongju\\output\\relocation\\中文路径 独立部署\\同据-v0.1.0\\迁移验收 临时数据",
+  "project_id": "5f17e0e855603fb0",
+  "finding_id": "ff4e48f1138ad6a6",
+  "review_note": "中文路径迁移验收：已查看原文，人工确认需修改。",
+  "document_formats": [
+    "DOCX",
+    "TXT",
+    "XLSX"
+  ],
+  "analysis_mode": "rules",
+  "finding_count": 3,
+  "finding_keys": [
+    "活动地点",
+    "活动日期",
+    "预算总额"
+  ],
+  "exports": [
+    {
+      "format": "html",
+      "bytes": 3873,
+      "status": "PASS"
+    },
+    {
+      "format": "csv",
+      "bytes": 1280,
+      "status": "PASS"
+    },
+    {
+      "format": "json",
+      "bytes": 40071,
+      "status": "PASS"
+    }
+  ],
+  "requests": [
+    {
+      "path": "/api/state",
+      "status": 200,
+      "bytes": 170
+    },
+    {
+      "path": "/api/demo",
+      "status": 200,
+      "bytes": 7021
+    },
+    {
+      "path": "/api/analyze",
+      "status": 200,
+      "bytes": 135
+    },
+    {
+      "path": "/api/job?id=b3414fbb89357084",
+      "status": 200,
+      "bytes": 122
+    },
+    {
+      "path": "/api/project?id=5f17e0e855603fb0",
+      "status": 200,
+      "bytes": 25466
+    },
+    {
+      "path": "/api/review",
+      "status": 200,
+      "bytes": 25561
+    },
+    {
+      "path": "/api/project?id=5f17e0e855603fb0",
+      "status": 200,
+      "bytes": 25581
+    },
+    {
+      "path": "/api/export?id=5f17e0e855603fb0&format=html",
+      "status": 200,
+      "bytes": 3873
+    },
+    {
+      "path": "/api/export?id=5f17e0e855603fb0&format=csv",
+      "status": 200,
+      "bytes": 1280
+    },
+    {
+      "path": "/api/export?id=5f17e0e855603fb0&format=json",
+      "status": 200,
+      "bytes": 40071
+    }
+  ],
+  "process_stop": "PASS: 两个自建前台服务器会话均已通过 Ctrl+C 退出，8793 已不响应",
+  "persist_after_restart": "PASS",
+  "tested_hong_kong": "2026-11-01T14:45:51+08:00",
+  "source_evidence_check": {
+    "result": "PASS",
+    "evidence_count": 9,
+    "checks": [
+      "quote in original block",
+      "value in quote",
+      "location equals original block location"
+    ]
+  }
+}

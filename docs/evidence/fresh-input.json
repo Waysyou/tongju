@@ -1,0 +1,237 @@
+{
+  "type": "warm-model-new-input",
+  "seconds": 2.222,
+  "metrics": {
+    "calls": 1,
+    "seconds": 2.22,
+    "rejected": 0,
+    "skipped_blocks": 0,
+    "skipped_block_ids": [],
+    "processed_blocks": 1,
+    "model": "Spark-X2.5-4B",
+    "failed_batches": 0,
+    "batches": [
+      {
+        "block_ids": [
+          "1644bbe3610f:3"
+        ],
+        "status": "parsed",
+        "items": 2
+      }
+    ],
+    "accepted_facts": 2,
+    "rule_covered_blocks": 6
+  },
+  "ai_facts": [
+    {
+      "id": "62d5844f73ba5f2d",
+      "key": "参与人数",
+      "value": "四十八人",
+      "normalized": {
+        "kind": "person",
+        "value": "48",
+        "partial": false
+      },
+      "document_id": "1644bbe3610fedb1",
+      "document_name": "发布会通知.txt",
+      "block_id": "1644bbe3610f:3",
+      "location": "第 3 行",
+      "quote": "四十八人",
+      "text": "本次活动安排四十八人参加，活动经费总计九千元。",
+      "origin": "spark",
+      "entity": {
+        "活动名称": "新品发布会"
+      },
+      "phase": "current",
+      "quote_start": 6,
+      "quote_end": 10,
+      "value_start": 6,
+      "value_end": 10,
+      "source": {
+        "kind": "line",
+        "line": 3
+      }
+    },
+    {
+      "id": "00b41195180c6206",
+      "key": "预算总额",
+      "value": "九千元",
+      "normalized": {
+        "kind": "CNY",
+        "value": "9E+3",
+        "partial": false
+      },
+      "document_id": "1644bbe3610fedb1",
+      "document_name": "发布会通知.txt",
+      "block_id": "1644bbe3610f:3",
+      "location": "第 3 行",
+      "quote": "九千元",
+      "text": "本次活动安排四十八人参加，活动经费总计九千元。",
+      "origin": "spark",
+      "entity": {
+        "活动名称": "新品发布会"
+      },
+      "phase": "current",
+      "quote_start": 19,
+      "quote_end": 22,
+      "value_start": 19,
+      "value_end": 22,
+      "source": {
+        "kind": "line",
+        "line": 3
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "a8c4aa7641107ec4",
+      "key": "参与人数",
+      "title": "参与人数存在不同表述",
+      "kind": "review",
+      "origin": "spark",
+      "status": "pending",
+      "note": "",
+      "explanation": "所选材料中提取到 2 种取值。请核对是否属于同一对象、同一阶段；差异不等于某份材料错误。",
+      "entity": {
+        "活动名称": "新品发布会"
+      },
+      "phase": "current",
+      "unit": "person",
+      "evidence": [
+        {
+          "id": "56a5aac3cf8c4b33",
+          "key": "参与人数",
+          "value": "42人",
+          "normalized": {
+            "kind": "person",
+            "value": "42",
+            "partial": false
+          },
+          "document_id": "798999c3fa1bf11b",
+          "document_name": "发布会方案.txt",
+          "block_id": "798999c3fa1b:2",
+          "location": "第 2 行",
+          "quote": "参与人数：42人",
+          "text": "参与人数：42人",
+          "origin": "rule",
+          "entity": {
+            "活动名称": "新品发布会"
+          },
+          "phase": "current",
+          "quote_start": 0,
+          "quote_end": 8,
+          "value_start": 5,
+          "value_end": 8,
+          "source": {
+            "kind": "line",
+            "line": 2
+          }
+        },
+        {
+          "id": "62d5844f73ba5f2d",
+          "key": "参与人数",
+          "value": "四十八人",
+          "normalized": {
+            "kind": "person",
+            "value": "48",
+            "partial": false
+          },
+          "document_id": "1644bbe3610fedb1",
+          "document_name": "发布会通知.txt",
+          "block_id": "1644bbe3610f:3",
+          "location": "第 3 行",
+          "quote": "四十八人",
+          "text": "本次活动安排四十八人参加，活动经费总计九千元。",
+          "origin": "spark",
+          "entity": {
+            "活动名称": "新品发布会"
+          },
+          "phase": "current",
+          "quote_start": 6,
+          "quote_end": 10,
+          "value_start": 6,
+          "value_end": 10,
+          "source": {
+            "kind": "line",
+            "line": 3
+          }
+        }
+      ]
+    },
+    {
+      "id": "56c3c2fb4db21496",
+      "key": "预算总额",
+      "title": "预算总额存在不同表述",
+      "kind": "review",
+      "origin": "spark",
+      "status": "pending",
+      "note": "",
+      "explanation": "所选材料中提取到 2 种取值。请核对是否属于同一对象、同一阶段；差异不等于某份材料错误。",
+      "entity": {
+        "活动名称": "新品发布会"
+      },
+      "phase": "current",
+      "unit": "CNY",
+      "evidence": [
+        {
+          "id": "ed6d1bd9b05d3b0d",
+          "key": "预算总额",
+          "value": "8000元",
+          "normalized": {
+            "kind": "CNY",
+            "value": "8E+3",
+            "partial": false
+          },
+          "document_id": "798999c3fa1bf11b",
+          "document_name": "发布会方案.txt",
+          "block_id": "798999c3fa1b:3",
+          "location": "第 3 行",
+          "quote": "预算总额：8000元",
+          "text": "预算总额：8000元",
+          "origin": "rule",
+          "entity": {
+            "活动名称": "新品发布会"
+          },
+          "phase": "current",
+          "quote_start": 0,
+          "quote_end": 10,
+          "value_start": 5,
+          "value_end": 10,
+          "source": {
+            "kind": "line",
+            "line": 3
+          }
+        },
+        {
+          "id": "00b41195180c6206",
+          "key": "预算总额",
+          "value": "九千元",
+          "normalized": {
+            "kind": "CNY",
+            "value": "9E+3",
+            "partial": false
+          },
+          "document_id": "1644bbe3610fedb1",
+          "document_name": "发布会通知.txt",
+          "block_id": "1644bbe3610f:3",
+          "location": "第 3 行",
+          "quote": "九千元",
+          "text": "本次活动安排四十八人参加，活动经费总计九千元。",
+          "origin": "spark",
+          "entity": {
+            "活动名称": "新品发布会"
+          },
+          "phase": "current",
+          "quote_start": 19,
+          "quote_end": 22,
+          "value_start": 19,
+          "value_end": 22,
+          "source": {
+            "kind": "line",
+            "line": 3
+          }
+        }
+      ]
+    }
+  ]
+}

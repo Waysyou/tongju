@@ -1,0 +1,1344 @@
+{
+  "at": "2026-11-01T14:52:29.146467+08:00",
+  "type": "live-model-smoke",
+  "endpoint": "http://127.0.0.1:8088/v1",
+  "network_destinations": [
+    "127.0.0.1:8088"
+  ],
+  "gpu_samples": [
+    {
+      "at": 1793515949.2407026,
+      "total_used_mib": 5497.0,
+      "utilization_percent": 14.0,
+      "gpu_power_w": 23.1
+    },
+    {
+      "at": 1793515951.3332403,
+      "total_used_mib": 5498.0,
+      "utilization_percent": 12.0,
+      "gpu_power_w": 22.89
+    },
+    {
+      "at": 1793515953.4382863,
+      "total_used_mib": 5493.0,
+      "utilization_percent": 13.0,
+      "gpu_power_w": 22.46
+    },
+    {
+      "at": 1793515955.5394862,
+      "total_used_mib": 5498.0,
+      "utilization_percent": 17.0,
+      "gpu_power_w": 22.81
+    },
+    {
+      "at": 1793515957.6276116,
+      "total_used_mib": 5498.0,
+      "utilization_percent": 12.0,
+      "gpu_power_w": 22.66
+    },
+    {
+      "at": 1793515959.72489,
+      "total_used_mib": 5499.0,
+      "utilization_percent": 13.0,
+      "gpu_power_w": 22.68
+    },
+    {
+      "at": 1793515961.8280766,
+      "total_used_mib": 5493.0,
+      "utilization_percent": 13.0,
+      "gpu_power_w": 22.47
+    },
+    {
+      "at": 1793515963.9320314,
+      "total_used_mib": 5498.0,
+      "utilization_percent": 8.0,
+      "gpu_power_w": 21.77
+    },
+    {
+      "at": 1793515966.0497694,
+      "total_used_mib": 5501.0,
+      "utilization_percent": 9.0,
+      "gpu_power_w": 23.26
+    },
+    {
+      "at": 1793515968.1630335,
+      "total_used_mib": 5505.0,
+      "utilization_percent": 14.0,
+      "gpu_power_w": 22.69
+    },
+    {
+      "at": 1793515970.2578123,
+      "total_used_mib": 5501.0,
+      "utilization_percent": 15.0,
+      "gpu_power_w": 22.52
+    },
+    {
+      "at": 1793515972.3494112,
+      "total_used_mib": 5503.0,
+      "utilization_percent": 15.0,
+      "gpu_power_w": 22.89
+    },
+    {
+      "at": 1793515974.4509366,
+      "total_used_mib": 5511.0,
+      "utilization_percent": 10.0,
+      "gpu_power_w": 27.32
+    },
+    {
+      "at": 1793515976.5955772,
+      "total_used_mib": 5505.0,
+      "utilization_percent": 15.0,
+      "gpu_power_w": 22.6
+    },
+    {
+      "at": 1793515978.7021558,
+      "total_used_mib": 5510.0,
+      "utilization_percent": 12.0,
+      "gpu_power_w": 22.23
+    },
+    {
+      "at": 1793515980.7859514,
+      "total_used_mib": 5511.0,
+      "utilization_percent": 12.0,
+      "gpu_power_w": 22.47
+    },
+    {
+      "at": 1793515982.8668373,
+      "total_used_mib": 5516.0,
+      "utilization_percent": 15.0,
+      "gpu_power_w": 22.7
+    },
+    {
+      "at": 1793515984.943815,
+      "total_used_mib": 5517.0,
+      "utilization_percent": 21.0,
+      "gpu_power_w": 24.0
+    },
+    {
+      "at": 1793515987.0592554,
+      "total_used_mib": 5519.0,
+      "utilization_percent": 19.0,
+      "gpu_power_w": 28.29
+    },
+    {
+      "at": 1793515989.1419997,
+      "total_used_mib": 5532.0,
+      "utilization_percent": 92.0,
+      "gpu_power_w": 66.62
+    },
+    {
+      "at": 1793515991.2533548,
+      "total_used_mib": 5552.0,
+      "utilization_percent": 70.0,
+      "gpu_power_w": 61.04
+    }
+  ],
+  "model_status": {
+    "available": true,
+    "models": [
+      "Spark-X2.5-4B"
+    ],
+    "message": "本地模型已连接"
+  },
+  "rules": {
+    "job": {
+      "id": "51e0994cb22e8208",
+      "project_id": "43029aa2ab6b44c1",
+      "status": "done",
+      "message": "核对完成",
+      "progress": 100
+    },
+    "analysis": {
+      "at": "2026-11-01T14:52:29+08:00",
+      "mode": "rules",
+      "seconds": 0.01,
+      "rule_facts": 19,
+      "ai_facts": 0,
+      "model": null,
+      "metrics": null,
+      "warnings": [],
+      "coverage": "仅比较已提取的同名字段；不检查材料完整性、不验证事实真伪。所选材料应属于同一对象与同一阶段。"
+    },
+    "findings": [
+      {
+        "key": "活动地点",
+        "origin": "rule"
+      },
+      {
+        "key": "活动日期",
+        "origin": "rule"
+      },
+      {
+        "key": "预算总额",
+        "origin": "rule"
+      }
+    ]
+  },
+  "ai_job": {
+    "id": "36eb7bb8b4c69a35",
+    "project_id": "43029aa2ab6b44c1",
+    "status": "done",
+    "message": "核对完成",
+    "progress": 100
+  },
+  "ai": {
+    "analysis": {
+      "at": "2026-11-01T14:53:09+08:00",
+      "mode": "ai",
+      "seconds": 40.59,
+      "rule_facts": 19,
+      "ai_facts": 1,
+      "model": "Spark-X2.5-4B",
+      "metrics": {
+        "calls": 1,
+        "seconds": 40.59,
+        "rejected": 0,
+        "skipped_blocks": 0,
+        "skipped_block_ids": [],
+        "processed_blocks": 9,
+        "model": "Spark-X2.5-4B",
+        "failed_batches": 0,
+        "batches": [
+          {
+            "block_ids": [
+              "a06552b9190c:1",
+              "a06552b9190c:2",
+              "a06552b9190c:8",
+              "33262b6efae2:1",
+              "33262b6efae2:8",
+              "cb41b0546ef6:1",
+              "cb41b0546ef6:2",
+              "cb41b0546ef6:9",
+              "cb41b0546ef6:10"
+            ],
+            "status": "parsed",
+            "items": 1
+          }
+        ],
+        "accepted_facts": 1,
+        "rule_covered_blocks": 19
+      },
+      "warnings": [],
+      "coverage": "仅比较已提取的同名字段；不检查材料完整性、不验证事实真伪。所选材料应属于同一对象与同一阶段。"
+    },
+    "facts": [
+      {
+        "id": "3ade7046f49f47a9",
+        "key": "参与人数",
+        "value": "三十五人",
+        "normalized": {
+          "kind": "person",
+          "value": "35",
+          "partial": false
+        },
+        "document_id": "cb41b0546ef651ef",
+        "document_name": "03_活动通知.txt",
+        "block_id": "cb41b0546ef6:9",
+        "location": "第 9 行",
+        "quote": "本次活动安排三十五人参加。",
+        "text": "本次活动安排三十五人参加。",
+        "origin": "spark",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 13,
+        "value_start": 6,
+        "value_end": 10,
+        "source": {
+          "kind": "line",
+          "line": 9
+        }
+      },
+      {
+        "id": "694f3601e7dc123c",
+        "key": "活动名称",
+        "value": "社区读书日",
+        "normalized": {
+          "kind": "text",
+          "value": "社区读书日",
+          "partial": false
+        },
+        "document_id": "a06552b9190c58b7",
+        "document_name": "01_活动方案.docx",
+        "block_id": "a06552b9190c:3",
+        "location": "正文第 3 段",
+        "quote": "活动名称：社区读书日",
+        "text": "活动名称：社区读书日",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 10,
+        "value_start": 5,
+        "value_end": 10,
+        "source": {
+          "part": "word/document.xml",
+          "paragraph": 3,
+          "kind": "paragraph"
+        }
+      },
+      {
+        "id": "aac5859ddb3ba0db",
+        "key": "活动日期",
+        "value": "2026年11月15日",
+        "normalized": {
+          "kind": "date",
+          "value": "2026-11-15",
+          "partial": false
+        },
+        "document_id": "a06552b9190c58b7",
+        "document_name": "01_活动方案.docx",
+        "block_id": "a06552b9190c:4",
+        "location": "正文第 4 段",
+        "quote": "活动日期：2026年11月15日",
+        "text": "活动日期：2026年11月15日",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 16,
+        "value_start": 5,
+        "value_end": 16,
+        "source": {
+          "part": "word/document.xml",
+          "paragraph": 4,
+          "kind": "paragraph"
+        }
+      },
+      {
+        "id": "b8af1c32b1283993",
+        "key": "参与人数",
+        "value": "30人",
+        "normalized": {
+          "kind": "person",
+          "value": "3E+1",
+          "partial": false
+        },
+        "document_id": "a06552b9190c58b7",
+        "document_name": "01_活动方案.docx",
+        "block_id": "a06552b9190c:5",
+        "location": "正文第 5 段",
+        "quote": "参与人数：30人",
+        "text": "参与人数：30人",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 8,
+        "value_start": 5,
+        "value_end": 8,
+        "source": {
+          "part": "word/document.xml",
+          "paragraph": 5,
+          "kind": "paragraph"
+        }
+      },
+      {
+        "id": "ca53007bd0650865",
+        "key": "志愿者人数",
+        "value": "6人",
+        "normalized": {
+          "kind": "person",
+          "value": "6",
+          "partial": false
+        },
+        "document_id": "a06552b9190c58b7",
+        "document_name": "01_活动方案.docx",
+        "block_id": "a06552b9190c:6",
+        "location": "正文第 6 段",
+        "quote": "志愿者人数：6人",
+        "text": "志愿者人数：6人",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 8,
+        "value_start": 6,
+        "value_end": 8,
+        "source": {
+          "part": "word/document.xml",
+          "paragraph": 6,
+          "kind": "paragraph"
+        }
+      },
+      {
+        "id": "2449983089db2ca5",
+        "key": "活动地点",
+        "value": "社区阅览室",
+        "normalized": {
+          "kind": "text",
+          "value": "社区阅览室",
+          "partial": false
+        },
+        "document_id": "a06552b9190c58b7",
+        "document_name": "01_活动方案.docx",
+        "block_id": "a06552b9190c:7",
+        "location": "正文第 7 段",
+        "quote": "活动地点：社区阅览室",
+        "text": "活动地点：社区阅览室",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 10,
+        "value_start": 5,
+        "value_end": 10,
+        "source": {
+          "part": "word/document.xml",
+          "paragraph": 7,
+          "kind": "paragraph"
+        }
+      },
+      {
+        "id": "f1e6433f632c3f3d",
+        "key": "预算总额",
+        "value": "5000元",
+        "normalized": {
+          "kind": "CNY",
+          "value": "5E+3",
+          "partial": false
+        },
+        "document_id": "a06552b9190c58b7",
+        "document_name": "01_活动方案.docx",
+        "block_id": "a06552b9190c:9",
+        "location": "正文表 1 · 第 1 行",
+        "quote": "预算总额：5000元",
+        "text": "预算总额：5000元",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 10,
+        "value_start": 5,
+        "value_end": 10,
+        "source": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 1,
+          "kind": "key-value-row",
+          "cells": [
+            {
+              "column": 1,
+              "text": "预算总额"
+            },
+            {
+              "column": 2,
+              "text": "5000元"
+            }
+          ]
+        }
+      },
+      {
+        "id": "1e8efe1a123573ae",
+        "key": "版本号",
+        "value": "v1.0",
+        "normalized": {
+          "kind": "text",
+          "value": "v1.0",
+          "partial": false
+        },
+        "document_id": "a06552b9190c58b7",
+        "document_name": "01_活动方案.docx",
+        "block_id": "a06552b9190c:10",
+        "location": "正文表 1 · 第 2 行",
+        "quote": "版本号：v1.0",
+        "text": "版本号：v1.0",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 8,
+        "value_start": 4,
+        "value_end": 8,
+        "source": {
+          "part": "word/document.xml",
+          "table": 1,
+          "row": 2,
+          "kind": "key-value-row",
+          "cells": [
+            {
+              "column": 1,
+              "text": "版本号"
+            },
+            {
+              "column": 2,
+              "text": "v1.0"
+            }
+          ]
+        }
+      },
+      {
+        "id": "164f862f749819a8",
+        "key": "活动名称",
+        "value": "社区读书日",
+        "normalized": {
+          "kind": "text",
+          "value": "社区读书日",
+          "partial": false
+        },
+        "document_id": "33262b6efae27a9f",
+        "document_name": "02_活动预算.xlsx",
+        "block_id": "33262b6efae2:2",
+        "location": "活动预算!A2:B2",
+        "quote": "活动名称：社区读书日",
+        "text": "活动名称：社区读书日",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 10,
+        "value_start": 5,
+        "value_end": 10,
+        "source": {
+          "part": "xl/worksheets/sheet1.xml",
+          "sheet": "活动预算",
+          "cells": [
+            "A2",
+            "B2"
+          ],
+          "kind": "key-value-row"
+        }
+      },
+      {
+        "id": "486a8029f3fafd16",
+        "key": "活动日期",
+        "value": "2026-11-16",
+        "normalized": {
+          "kind": "date",
+          "value": "2026-11-16",
+          "partial": false
+        },
+        "document_id": "33262b6efae27a9f",
+        "document_name": "02_活动预算.xlsx",
+        "block_id": "33262b6efae2:3",
+        "location": "活动预算!A3:B3",
+        "quote": "活动日期：2026-11-16",
+        "text": "活动日期：2026-11-16",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 15,
+        "value_start": 5,
+        "value_end": 15,
+        "source": {
+          "part": "xl/worksheets/sheet1.xml",
+          "sheet": "活动预算",
+          "cells": [
+            "A3",
+            "B3"
+          ],
+          "kind": "key-value-row"
+        }
+      },
+      {
+        "id": "b6b6a395a4207086",
+        "key": "预算总额",
+        "value": "6000元",
+        "normalized": {
+          "kind": "CNY",
+          "value": "6E+3",
+          "partial": false
+        },
+        "document_id": "33262b6efae27a9f",
+        "document_name": "02_活动预算.xlsx",
+        "block_id": "33262b6efae2:4",
+        "location": "活动预算!A4:B4",
+        "quote": "预算总额：6000元",
+        "text": "预算总额：6000元",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 10,
+        "value_start": 5,
+        "value_end": 10,
+        "source": {
+          "part": "xl/worksheets/sheet1.xml",
+          "sheet": "活动预算",
+          "cells": [
+            "A4",
+            "B4"
+          ],
+          "kind": "key-value-row"
+        }
+      },
+      {
+        "id": "17e0ac95f19b2068",
+        "key": "志愿者人数",
+        "value": "6人",
+        "normalized": {
+          "kind": "person",
+          "value": "6",
+          "partial": false
+        },
+        "document_id": "33262b6efae27a9f",
+        "document_name": "02_活动预算.xlsx",
+        "block_id": "33262b6efae2:5",
+        "location": "活动预算!A5:B5",
+        "quote": "志愿者人数：6人",
+        "text": "志愿者人数：6人",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 8,
+        "value_start": 6,
+        "value_end": 8,
+        "source": {
+          "part": "xl/worksheets/sheet1.xml",
+          "sheet": "活动预算",
+          "cells": [
+            "A5",
+            "B5"
+          ],
+          "kind": "key-value-row"
+        }
+      },
+      {
+        "id": "6bd791b2aaf4f748",
+        "key": "活动地点",
+        "value": "社区多功能厅",
+        "normalized": {
+          "kind": "text",
+          "value": "社区多功能厅",
+          "partial": false
+        },
+        "document_id": "33262b6efae27a9f",
+        "document_name": "02_活动预算.xlsx",
+        "block_id": "33262b6efae2:6",
+        "location": "活动预算!A6:B6",
+        "quote": "活动地点：社区多功能厅",
+        "text": "活动地点：社区多功能厅",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 11,
+        "value_start": 5,
+        "value_end": 11,
+        "source": {
+          "part": "xl/worksheets/sheet1.xml",
+          "sheet": "活动预算",
+          "cells": [
+            "A6",
+            "B6"
+          ],
+          "kind": "key-value-row"
+        }
+      },
+      {
+        "id": "40f52ec03e27867c",
+        "key": "版本号",
+        "value": "v1.0",
+        "normalized": {
+          "kind": "text",
+          "value": "v1.0",
+          "partial": false
+        },
+        "document_id": "33262b6efae27a9f",
+        "document_name": "02_活动预算.xlsx",
+        "block_id": "33262b6efae2:7",
+        "location": "活动预算!A7:B7",
+        "quote": "版本号：v1.0",
+        "text": "版本号：v1.0",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 8,
+        "value_start": 4,
+        "value_end": 8,
+        "source": {
+          "part": "xl/worksheets/sheet1.xml",
+          "sheet": "活动预算",
+          "cells": [
+            "A7",
+            "B7"
+          ],
+          "kind": "key-value-row"
+        }
+      },
+      {
+        "id": "a160c435f45f61d9",
+        "key": "活动名称",
+        "value": "社区读书日",
+        "normalized": {
+          "kind": "text",
+          "value": "社区读书日",
+          "partial": false
+        },
+        "document_id": "cb41b0546ef651ef",
+        "document_name": "03_活动通知.txt",
+        "block_id": "cb41b0546ef6:3",
+        "location": "第 3 行",
+        "quote": "活动名称：社区读书日",
+        "text": "活动名称：社区读书日",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 10,
+        "value_start": 5,
+        "value_end": 10,
+        "source": {
+          "kind": "line",
+          "line": 3
+        }
+      },
+      {
+        "id": "01541307ceae8be0",
+        "key": "活动日期",
+        "value": "2026年11月15日",
+        "normalized": {
+          "kind": "date",
+          "value": "2026-11-15",
+          "partial": false
+        },
+        "document_id": "cb41b0546ef651ef",
+        "document_name": "03_活动通知.txt",
+        "block_id": "cb41b0546ef6:4",
+        "location": "第 4 行",
+        "quote": "活动日期：2026年11月15日",
+        "text": "活动日期：2026年11月15日",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 16,
+        "value_start": 5,
+        "value_end": 16,
+        "source": {
+          "kind": "line",
+          "line": 4
+        }
+      },
+      {
+        "id": "35658869dd9ed476",
+        "key": "活动地点",
+        "value": "社区阅览室",
+        "normalized": {
+          "kind": "text",
+          "value": "社区阅览室",
+          "partial": false
+        },
+        "document_id": "cb41b0546ef651ef",
+        "document_name": "03_活动通知.txt",
+        "block_id": "cb41b0546ef6:5",
+        "location": "第 5 行",
+        "quote": "活动地点：社区阅览室",
+        "text": "活动地点：社区阅览室",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 10,
+        "value_start": 5,
+        "value_end": 10,
+        "source": {
+          "kind": "line",
+          "line": 5
+        }
+      },
+      {
+        "id": "e5272b196a7be47b",
+        "key": "预算总额",
+        "value": "0.5万元",
+        "normalized": {
+          "kind": "CNY",
+          "value": "5E+3",
+          "partial": false
+        },
+        "document_id": "cb41b0546ef651ef",
+        "document_name": "03_活动通知.txt",
+        "block_id": "cb41b0546ef6:6",
+        "location": "第 6 行",
+        "quote": "预算总额：0.5万元",
+        "text": "预算总额：0.5万元",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 10,
+        "value_start": 5,
+        "value_end": 10,
+        "source": {
+          "kind": "line",
+          "line": 6
+        }
+      },
+      {
+        "id": "442ec352773efc31",
+        "key": "志愿者人数",
+        "value": "6人",
+        "normalized": {
+          "kind": "person",
+          "value": "6",
+          "partial": false
+        },
+        "document_id": "cb41b0546ef651ef",
+        "document_name": "03_活动通知.txt",
+        "block_id": "cb41b0546ef6:7",
+        "location": "第 7 行",
+        "quote": "志愿者人数：6人",
+        "text": "志愿者人数：6人",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 8,
+        "value_start": 6,
+        "value_end": 8,
+        "source": {
+          "kind": "line",
+          "line": 7
+        }
+      },
+      {
+        "id": "f30aa8a14e13ca6e",
+        "key": "版本号",
+        "value": "v1.0",
+        "normalized": {
+          "kind": "text",
+          "value": "v1.0",
+          "partial": false
+        },
+        "document_id": "cb41b0546ef651ef",
+        "document_name": "03_活动通知.txt",
+        "block_id": "cb41b0546ef6:8",
+        "location": "第 8 行",
+        "quote": "版本号：v1.0",
+        "text": "版本号：v1.0",
+        "origin": "rule",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "quote_start": 0,
+        "quote_end": 8,
+        "value_start": 4,
+        "value_end": 8,
+        "source": {
+          "kind": "line",
+          "line": 8
+        }
+      }
+    ],
+    "findings": [
+      {
+        "id": "ff4e48f1138ad6a6",
+        "key": "活动地点",
+        "title": "活动地点存在不同表述",
+        "kind": "difference",
+        "origin": "rule",
+        "status": "pending",
+        "note": "",
+        "explanation": "所选材料中提取到 2 种取值。请核对是否属于同一对象、同一阶段；差异不等于某份材料错误。",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "unit": "text",
+        "evidence": [
+          {
+            "id": "2449983089db2ca5",
+            "key": "活动地点",
+            "value": "社区阅览室",
+            "normalized": {
+              "kind": "text",
+              "value": "社区阅览室",
+              "partial": false
+            },
+            "document_id": "a06552b9190c58b7",
+            "document_name": "01_活动方案.docx",
+            "block_id": "a06552b9190c:7",
+            "location": "正文第 7 段",
+            "quote": "活动地点：社区阅览室",
+            "text": "活动地点：社区阅览室",
+            "origin": "rule",
+            "entity": {
+              "活动名称": "社区读书日"
+            },
+            "phase": "current",
+            "quote_start": 0,
+            "quote_end": 10,
+            "value_start": 5,
+            "value_end": 10,
+            "source": {
+              "part": "word/document.xml",
+              "paragraph": 7,
+              "kind": "paragraph"
+            }
+          },
+          {
+            "id": "6bd791b2aaf4f748",
+            "key": "活动地点",
+            "value": "社区多功能厅",
+            "normalized": {
+              "kind": "text",
+              "value": "社区多功能厅",
+              "partial": false
+            },
+            "document_id": "33262b6efae27a9f",
+            "document_name": "02_活动预算.xlsx",
+            "block_id": "33262b6efae2:6",
+            "location": "活动预算!A6:B6",
+            "quote": "活动地点：社区多功能厅",
+            "text": "活动地点：社区多功能厅",
+            "origin": "rule",
+            "entity": {
+              "活动名称": "社区读书日"
+            },
+            "phase": "current",
+            "quote_start": 0,
+            "quote_end": 11,
+            "value_start": 5,
+            "value_end": 11,
+            "source": {
+              "part": "xl/worksheets/sheet1.xml",
+              "sheet": "活动预算",
+              "cells": [
+                "A6",
+                "B6"
+              ],
+              "kind": "key-value-row"
+            }
+          },
+          {
+            "id": "35658869dd9ed476",
+            "key": "活动地点",
+            "value": "社区阅览室",
+            "normalized": {
+              "kind": "text",
+              "value": "社区阅览室",
+              "partial": false
+            },
+            "document_id": "cb41b0546ef651ef",
+            "document_name": "03_活动通知.txt",
+            "block_id": "cb41b0546ef6:5",
+            "location": "第 5 行",
+            "quote": "活动地点：社区阅览室",
+            "text": "活动地点：社区阅览室",
+            "origin": "rule",
+            "entity": {
+              "活动名称": "社区读书日"
+            },
+            "phase": "current",
+            "quote_start": 0,
+            "quote_end": 10,
+            "value_start": 5,
+            "value_end": 10,
+            "source": {
+              "kind": "line",
+              "line": 5
+            }
+          }
+        ]
+      },
+      {
+        "id": "ba53a219f6190566",
+        "key": "活动日期",
+        "title": "活动日期存在不同表述",
+        "kind": "difference",
+        "origin": "rule",
+        "status": "pending",
+        "note": "",
+        "explanation": "所选材料中提取到 2 种取值。请核对是否属于同一对象、同一阶段；差异不等于某份材料错误。",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "unit": "date",
+        "evidence": [
+          {
+            "id": "aac5859ddb3ba0db",
+            "key": "活动日期",
+            "value": "2026年11月15日",
+            "normalized": {
+              "kind": "date",
+              "value": "2026-11-15",
+              "partial": false
+            },
+            "document_id": "a06552b9190c58b7",
+            "document_name": "01_活动方案.docx",
+            "block_id": "a06552b9190c:4",
+            "location": "正文第 4 段",
+            "quote": "活动日期：2026年11月15日",
+            "text": "活动日期：2026年11月15日",
+            "origin": "rule",
+            "entity": {
+              "活动名称": "社区读书日"
+            },
+            "phase": "current",
+            "quote_start": 0,
+            "quote_end": 16,
+            "value_start": 5,
+            "value_end": 16,
+            "source": {
+              "part": "word/document.xml",
+              "paragraph": 4,
+              "kind": "paragraph"
+            }
+          },
+          {
+            "id": "486a8029f3fafd16",
+            "key": "活动日期",
+            "value": "2026-11-16",
+            "normalized": {
+              "kind": "date",
+              "value": "2026-11-16",
+              "partial": false
+            },
+            "document_id": "33262b6efae27a9f",
+            "document_name": "02_活动预算.xlsx",
+            "block_id": "33262b6efae2:3",
+            "location": "活动预算!A3:B3",
+            "quote": "活动日期：2026-11-16",
+            "text": "活动日期：2026-11-16",
+            "origin": "rule",
+            "entity": {
+              "活动名称": "社区读书日"
+            },
+            "phase": "current",
+            "quote_start": 0,
+            "quote_end": 15,
+            "value_start": 5,
+            "value_end": 15,
+            "source": {
+              "part": "xl/worksheets/sheet1.xml",
+              "sheet": "活动预算",
+              "cells": [
+                "A3",
+                "B3"
+              ],
+              "kind": "key-value-row"
+            }
+          },
+          {
+            "id": "01541307ceae8be0",
+            "key": "活动日期",
+            "value": "2026年11月15日",
+            "normalized": {
+              "kind": "date",
+              "value": "2026-11-15",
+              "partial": false
+            },
+            "document_id": "cb41b0546ef651ef",
+            "document_name": "03_活动通知.txt",
+            "block_id": "cb41b0546ef6:4",
+            "location": "第 4 行",
+            "quote": "活动日期：2026年11月15日",
+            "text": "活动日期：2026年11月15日",
+            "origin": "rule",
+            "entity": {
+              "活动名称": "社区读书日"
+            },
+            "phase": "current",
+            "quote_start": 0,
+            "quote_end": 16,
+            "value_start": 5,
+            "value_end": 16,
+            "source": {
+              "kind": "line",
+              "line": 4
+            }
+          }
+        ]
+      },
+      {
+        "id": "b5115ff8fac4ca75",
+        "key": "预算总额",
+        "title": "预算总额存在不同表述",
+        "kind": "difference",
+        "origin": "rule",
+        "status": "pending",
+        "note": "",
+        "explanation": "所选材料中提取到 2 种取值。请核对是否属于同一对象、同一阶段；差异不等于某份材料错误。",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "unit": "CNY",
+        "evidence": [
+          {
+            "id": "f1e6433f632c3f3d",
+            "key": "预算总额",
+            "value": "5000元",
+            "normalized": {
+              "kind": "CNY",
+              "value": "5E+3",
+              "partial": false
+            },
+            "document_id": "a06552b9190c58b7",
+            "document_name": "01_活动方案.docx",
+            "block_id": "a06552b9190c:9",
+            "location": "正文表 1 · 第 1 行",
+            "quote": "预算总额：5000元",
+            "text": "预算总额：5000元",
+            "origin": "rule",
+            "entity": {
+              "活动名称": "社区读书日"
+            },
+            "phase": "current",
+            "quote_start": 0,
+            "quote_end": 10,
+            "value_start": 5,
+            "value_end": 10,
+            "source": {
+              "part": "word/document.xml",
+              "table": 1,
+              "row": 1,
+              "kind": "key-value-row",
+              "cells": [
+                {
+                  "column": 1,
+                  "text": "预算总额"
+                },
+                {
+                  "column": 2,
+                  "text": "5000元"
+                }
+              ]
+            }
+          },
+          {
+            "id": "b6b6a395a4207086",
+            "key": "预算总额",
+            "value": "6000元",
+            "normalized": {
+              "kind": "CNY",
+              "value": "6E+3",
+              "partial": false
+            },
+            "document_id": "33262b6efae27a9f",
+            "document_name": "02_活动预算.xlsx",
+            "block_id": "33262b6efae2:4",
+            "location": "活动预算!A4:B4",
+            "quote": "预算总额：6000元",
+            "text": "预算总额：6000元",
+            "origin": "rule",
+            "entity": {
+              "活动名称": "社区读书日"
+            },
+            "phase": "current",
+            "quote_start": 0,
+            "quote_end": 10,
+            "value_start": 5,
+            "value_end": 10,
+            "source": {
+              "part": "xl/worksheets/sheet1.xml",
+              "sheet": "活动预算",
+              "cells": [
+                "A4",
+                "B4"
+              ],
+              "kind": "key-value-row"
+            }
+          },
+          {
+            "id": "e5272b196a7be47b",
+            "key": "预算总额",
+            "value": "0.5万元",
+            "normalized": {
+              "kind": "CNY",
+              "value": "5E+3",
+              "partial": false
+            },
+            "document_id": "cb41b0546ef651ef",
+            "document_name": "03_活动通知.txt",
+            "block_id": "cb41b0546ef6:6",
+            "location": "第 6 行",
+            "quote": "预算总额：0.5万元",
+            "text": "预算总额：0.5万元",
+            "origin": "rule",
+            "entity": {
+              "活动名称": "社区读书日"
+            },
+            "phase": "current",
+            "quote_start": 0,
+            "quote_end": 10,
+            "value_start": 5,
+            "value_end": 10,
+            "source": {
+              "kind": "line",
+              "line": 6
+            }
+          }
+        ]
+      },
+      {
+        "id": "c5eca299c462f155",
+        "key": "参与人数",
+        "title": "参与人数存在不同表述",
+        "kind": "review",
+        "origin": "spark",
+        "status": "pending",
+        "note": "",
+        "explanation": "所选材料中提取到 2 种取值。请核对是否属于同一对象、同一阶段；差异不等于某份材料错误。",
+        "entity": {
+          "活动名称": "社区读书日"
+        },
+        "phase": "current",
+        "unit": "person",
+        "evidence": [
+          {
+            "id": "b8af1c32b1283993",
+            "key": "参与人数",
+            "value": "30人",
+            "normalized": {
+              "kind": "person",
+              "value": "3E+1",
+              "partial": false
+            },
+            "document_id": "a06552b9190c58b7",
+            "document_name": "01_活动方案.docx",
+            "block_id": "a06552b9190c:5",
+            "location": "正文第 5 段",
+            "quote": "参与人数：30人",
+            "text": "参与人数：30人",
+            "origin": "rule",
+            "entity": {
+              "活动名称": "社区读书日"
+            },
+            "phase": "current",
+            "quote_start": 0,
+            "quote_end": 8,
+            "value_start": 5,
+            "value_end": 8,
+            "source": {
+              "part": "word/document.xml",
+              "paragraph": 5,
+              "kind": "paragraph"
+            }
+          },
+          {
+            "id": "3ade7046f49f47a9",
+            "key": "参与人数",
+            "value": "三十五人",
+            "normalized": {
+              "kind": "person",
+              "value": "35",
+              "partial": false
+            },
+            "document_id": "cb41b0546ef651ef",
+            "document_name": "03_活动通知.txt",
+            "block_id": "cb41b0546ef6:9",
+            "location": "第 9 行",
+            "quote": "本次活动安排三十五人参加。",
+            "text": "本次活动安排三十五人参加。",
+            "origin": "spark",
+            "entity": {
+              "活动名称": "社区读书日"
+            },
+            "phase": "current",
+            "quote_start": 0,
+            "quote_end": 13,
+            "value_start": 6,
+            "value_end": 10,
+            "source": {
+              "kind": "line",
+              "line": 9
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "cancel": {
+    "job": {
+      "id": "ff040c50e4e01219",
+      "project_id": "43029aa2ab6b44c1",
+      "status": "cancelled",
+      "message": "核对已停止",
+      "progress": 100
+    },
+    "seconds_to_terminal_state": 0.05
+  },
+  "retry": {
+    "job": {
+      "id": "d17fe14cf4c72c80",
+      "project_id": "43029aa2ab6b44c1",
+      "status": "done",
+      "message": "核对完成",
+      "progress": 100
+    },
+    "analysis": {
+      "at": "2026-11-01T14:53:11+08:00",
+      "mode": "ai",
+      "seconds": 1.29,
+      "rule_facts": 19,
+      "ai_facts": 1,
+      "model": "Spark-X2.5-4B",
+      "metrics": {
+        "calls": 1,
+        "seconds": 1.29,
+        "rejected": 0,
+        "skipped_blocks": 0,
+        "skipped_block_ids": [],
+        "processed_blocks": 9,
+        "model": "Spark-X2.5-4B",
+        "failed_batches": 0,
+        "batches": [
+          {
+            "block_ids": [
+              "a06552b9190c:1",
+              "a06552b9190c:2",
+              "a06552b9190c:8",
+              "33262b6efae2:1",
+              "33262b6efae2:8",
+              "cb41b0546ef6:1",
+              "cb41b0546ef6:2",
+              "cb41b0546ef6:9",
+              "cb41b0546ef6:10"
+            ],
+            "status": "parsed",
+            "items": 1
+          }
+        ],
+        "accepted_facts": 1,
+        "rule_covered_blocks": 19
+      },
+      "warnings": [],
+      "coverage": "仅比较已提取的同名字段；不检查材料完整性、不验证事实真伪。所选材料应属于同一对象与同一阶段。"
+    }
+  },
+  "pass": true
+}

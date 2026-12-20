@@ -1,0 +1,110 @@
+{
+  "at": "2026-11-01T15:42:32.722705+08:00",
+  "version": "0.1.2",
+  "pass": true,
+  "browser_assertions": 32,
+  "checks": [
+    "无圆形AI按钮、轨道和数字卡片",
+    "AI操作为普通尺寸按钮",
+    "已有结果时材料列表初始收起",
+    "规则核对3项差异",
+    "等价金额合并",
+    "备注持久化",
+    "原文定位与高亮",
+    "html导出成功",
+    "csv导出成功",
+    "json导出成功",
+    "无筛选匹配状态",
+    "真实Spark核对4项差异",
+    "AI引用可追溯",
+    "深色偏好持久化",
+    "侧栏偏好持久化",
+    "差异与复核进入桌面首屏",
+    "390px无整页横溢出",
+    "窄屏主操作可见",
+    "减少动态效果时无切换动画",
+    "900px无整页横溢出",
+    "空组禁用核对",
+    "12份上限导入后禁用添加",
+    "20条以上差异列表",
+    "12份长文件名和长标题窄屏无溢出",
+    "长差异列表独立滚动",
+    "末项可滚动选择",
+    "边界内容390px无溢出",
+    "未保存的失败检测不覆盖真实连接状态",
+    "运行中锁定重复核对",
+    "真实取消保留规则结果",
+    "普通内容390px无溢出",
+    "版本辅助文字达到11px"
+  ],
+  "amount_fix": {
+    "pass": true,
+    "values": [
+      {
+        "value": "5000元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      },
+      {
+        "value": "5100元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      },
+      {
+        "value": "5200元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      },
+      {
+        "value": "5300元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      },
+      {
+        "value": "5400元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      },
+      {
+        "value": "5500元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      },
+      {
+        "value": "5600元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      },
+      {
+        "value": "5700元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      },
+      {
+        "value": "5800元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      },
+      {
+        "value": "5900元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      },
+      {
+        "value": "6000元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      },
+      {
+        "value": "6100元",
+        "height": 28.796875,
+        "lineHeight": 28.8
+      }
+    ]
+  },
+  "long_fixture_findings": 31,
+  "cleanup_removed_only_created_fixtures": 2,
+  "console_errors": 0,
+  "console_warnings": 0,
+  "review": "initial FIX; one P2 resolved in targeted verdict; UI disposition SHIP"
+}

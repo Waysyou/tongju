@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+data/
+runtime/
+models/
+python/
+output/
+dist/
+.playwright-cli/
+.impeccable/
+design-specs/
+
+# Ignore older duplicate screenshots (curated v0.1.2 copies live as workbench-*.png)
+docs/assets/*v0.1.1*
+docs/assets/工作台-v0.1.2.png
+docs/assets/深色工作台-v0.1.2.png
+docs/assets/窄屏工作台-v0.1.2.png
+docs/assets/本地AI核对工作台.png
+docs/assets/规则核对工作台.png
+docs/evidence/*.log
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

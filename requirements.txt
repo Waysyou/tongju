@@ -1,0 +1,2 @@
+# Application runtime uses only Python standard library (Python 3.10+).
+# Optional fixture regeneration: python-docx, openpyxl.

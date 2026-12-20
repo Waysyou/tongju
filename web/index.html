@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>同据 · 本地材料核对</title>
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">跳到核对工作区</a>
+  <div class="app-shell" id="app-shell">
+    <aside class="sidebar" aria-label="材料组导航">
+      <div class="sidebar-head"><a class="brand" href="/" aria-label="同据首页"><img src="/icon.svg" alt="" width="32" height="32"><span>同据<small>本地材料核对工作台</small></span></a><button id="collapse-sidebar" class="icon-button collapse-button" aria-label="收起侧边栏" aria-expanded="true" title="收起侧边栏"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button></div>
+      <button class="button new-project" id="new-project" aria-label="新建材料组" title="新建材料组"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span class="sidebar-label">新建材料组</span></button>
+      <div class="section-label"><span>我的材料组</span><span id="project-count">0</span></div>
+      <nav id="project-list" class="project-list" aria-label="材料组"></nav>
+      <div class="sidebar-bottom">
+        <button class="sidebar-action" id="load-demo" aria-label="打开示例材料" title="打开示例材料"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h10l4 4v12H5zM14 4v5h5M8 13h8M8 16h5"/></svg><span class="sidebar-label">示例材料</span></button>
+        <button class="sidebar-action" id="open-settings" aria-label="本地模型设置" title="本地模型设置"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9zM8 12h8M12 8v8"/></svg><span class="sidebar-label">本地模型设置</span></button>
+        <button class="sidebar-action" id="toggle-theme" aria-label="切换深色外观" title="切换深色外观"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13.1A8.8 8.8 0 0 1 10.9 3.5 8.8 8.8 0 1 0 20.5 13.1Z"/></svg><span class="sidebar-label" id="theme-label">深色外观</span></button>
+        <div class="local-status"><span class="status-dot" id="model-dot"></span><span id="model-brief">模型连接未检测</span></div>
+        <div class="sidebar-version">同据 <span id="version">v0.1</span><span>仅本机访问</span></div>
+      </div>
+    </aside>
+
+    <main class="main" id="workspace" tabindex="-1">
+      <header class="topbar"><span class="breadcrumb">核对工作台 <span aria-hidden="true">/</span> <strong id="breadcrumb-project">材料核对</strong></span><span class="privacy-label"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 4 6v6c0 5 8 9 8 9s8-4 8-9V6zM8 12l3 3 5-6"/></svg>文件仅在本机处理</span></header>
+
+      <section id="welcome" class="welcome" hidden>
+        <svg class="welcome-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11v15H4zM9 8h11v13H9M7 11h5M7 14h5"/></svg>
+        <h1>开始核对材料</h1>
+        <p class="welcome-copy">新建材料组，导入同一项目的方案、通知或表格。核对后逐项查看原文，保存复核结果。</p>
+        <div class="welcome-actions"><button class="button primary" id="welcome-new">新建材料组</button><button class="button" id="welcome-demo">用示例体验</button></div>
+        <div class="welcome-footnotes"><span>支持 DOCX、XLSX、TXT、MD</span><span>原文件不会被修改</span></div>
+      </section>
+
+      <div id="project-workspace" class="project-workspace" hidden>
+        <section class="project-heading">
+          <div><div class="title-row"><h1 id="project-title"></h1><button class="icon-button" id="rename-project" aria-label="重命名材料组" title="重命名材料组"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l5-1L20 8l-4-4L5 15z"/></svg></button></div><p id="project-subtitle" class="subtle">请导入属于同一对象、同一阶段的材料。</p></div>
+
+        </section>
+
+        <section class="analysis-toolbar" aria-label="核对操作">
+          <div class="toolbar-group"><button class="button" id="add-files" aria-label="添加材料" title="添加材料"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>添加材料</button></div>
+          <div class="toolbar-group analysis-actions"><button class="button" id="run-rules">规则核对</button><button class="button primary" id="run-ai" aria-describedby="analysis-prompt analysis-description">AI 辅助核对</button></div>
+          <details class="export-menu" id="export-menu"><summary class="button" aria-label="导出核对报告">导出报告 <svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></summary><div class="menu-panel"><a id="export-html" href="#">HTML 报告 <small>可离线查看、打印</small></a><a id="export-csv" href="#">CSV 差异清单 <small>适合表格复核</small></a><a id="export-json" href="#">JSON 完整记录 <small>包含材料正文与证据</small></a><p>报告含原文，请确认后分享。</p></div></details>
+          <span class="toolbar-help" id="analysis-prompt">至少添加两份材料</span><span class="sr-only" id="analysis-description">AI辅助核对在本机模型中提取自然语言事实，所有线索均需人工复核。</span>
+        </section>
+        <details id="materials-panel" class="materials-panel" open><summary><span id="materials-title">材料 <span class="count-label" id="document-count">0 / 12</span></span><span class="material-disclosure">查看与管理<svg class="chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m7 10 5 5 5-5"/></svg></span></summary><section class="material-section" aria-labelledby="materials-title">
+          <input id="file-input" type="file" multiple accept=".docx,.xlsx,.txt,.md" hidden>
+          <div id="drop-zone" class="drop-zone" tabindex="0" role="button" aria-label="选择或拖入材料文件"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-4 4 4-4 4 4M4 16v4h16v-4"/></svg><div><strong>拖入文件，或点击选择</strong><span>DOCX、XLSX、TXT、MD · 每份最多12MB，每组最多12份</span></div></div>
+          <div id="upload-status" class="upload-status" role="status" hidden></div>
+          <div id="documents" class="documents"></div>
+        </section></details>
+        <section class="job-panel" id="job-panel" aria-live="polite" hidden><div class="job-heading"><span class="spinner" aria-hidden="true"></span><strong id="job-message">正在核对</strong><button class="text-button danger-text" id="cancel-job">停止核对</button></div><progress id="job-progress" value="0" max="100" aria-label="核对进度"></progress><p id="job-explanation">材料仅发送到你配置的本机模型服务。</p></section>
+
+        <div id="analysis-summary" class="analysis-summary" hidden></div>
+
+        <section class="results-section" aria-labelledby="results-title">
+          <div class="section-heading results-heading"><div class="result-title"><h2 id="results-title">差异与复核</h2><span id="result-count" class="count-label">尚未核对</span></div><span class="subtle" id="review-progress"></span></div>
+          <div class="result-controls"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search-findings" type="search" placeholder="搜索字段、文件名或原文" aria-label="搜索差异"></label><select id="status-filter" aria-label="按复核状态筛选"><option value="all">全部状态</option><option value="pending">待确认</option><option value="confirmed">确认需修改</option><option value="ignored">已忽略</option></select><select id="origin-filter" aria-label="按核对来源筛选"><option value="all">全部来源</option><option value="rule">规则提取</option><option value="spark">AI 参与提取</option></select></div>
+          <div id="result-empty" class="result-empty"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h4"/></svg><h3 id="result-empty-title">还没有核对结果</h3><p id="result-empty-copy">导入至少两份材料，选择一种核对方式。</p></div>
+          <div id="result-workbench" class="result-workbench" hidden><nav id="findings-list" class="findings-list" aria-label="差异项目"></nav><article id="finding-detail" class="finding-detail" aria-label="差异证据与人工复核"></article></div>
+        </section>
+        <footer class="workspace-footer">同据提供可复核的差异线索。未发现差异，不代表所有内容均一致。</footer>
+      </div>
+      <div class="boot-error" id="boot-error" hidden><h1>暂时无法连接工作台</h1><p id="boot-error-text"></p><button class="button primary" id="retry-boot">重新连接</button></div>
+    </main>
+  </div>
+
+  <dialog id="name-dialog" class="dialog compact-dialog"><form id="name-form"><div class="dialog-heading"><h2 id="name-dialog-title">新建材料组</h2><button type="button" class="icon-button close-dialog" aria-label="关闭">×</button></div><label class="field-label" for="project-name-input">材料组名称</label><input id="project-name-input" maxlength="80" required placeholder="例如：社区活动方案与预算"><p class="field-help">把同一项目、同一阶段的文件放在一组。</p><div class="dialog-actions"><button type="button" class="button close-dialog">取消</button><button class="button primary" id="save-name" type="submit">创建材料组</button></div></form></dialog>
+
+  <dialog id="settings-dialog" class="dialog settings-dialog"><form id="settings-form"><div class="dialog-heading"><div><h2>本地模型设置</h2><p>接入在这台电脑运行的模型服务</p></div><button type="button" class="icon-button close-dialog" aria-label="关闭">×</button></div><label class="field-label" for="model-endpoint">服务地址</label><input id="model-endpoint" type="url" required spellcheck="false" placeholder="http://127.0.0.1:8088/v1"><p class="field-help">只允许本机 HTTP 地址，兼容 llama.cpp、Ollama 等服务。</p><div class="model-detect-row"><button type="button" class="button" id="detect-model">检测连接</button><span id="model-detect-status" role="status">尚未检测</span></div><label class="field-label" for="model-name">模型名称</label><input id="model-name" list="available-models" required spellcheck="false" placeholder="Spark-X2.5-4B"><datalist id="available-models"></datalist><div class="settings-note"><strong>如何开始使用</strong><p>先运行项目随附的 Spark 启动脚本，待模型加载完成后检测连接。规则核对不需要模型；AI 核对会把材料片段发送到这里配置的本机服务。</p></div><div class="dialog-actions"><button type="button" class="button close-dialog">取消</button><button type="submit" class="button primary" id="save-settings">保存设置</button></div></form></dialog>
+
+  <dialog id="document-dialog" class="dialog document-dialog"><div class="dialog-heading"><div><h2 id="document-dialog-title">材料原文</h2><p id="document-dialog-description"></p></div><button type="button" class="icon-button close-dialog" aria-label="关闭">×</button></div><div id="document-warnings" class="document-warnings"></div><label class="search-box document-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search-blocks" type="search" placeholder="查找这份材料的文字" aria-label="搜索材料原文"></label><div id="document-blocks" class="document-blocks"></div><p class="document-footer">显示解析得到的文字及结构位置，不代表原文件的页面排版。</p></dialog>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+</body>
+</html>
