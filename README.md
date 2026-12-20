@@ -77,6 +77,8 @@ python -X utf8 -B -m tongju.server --open
 
 ## 三、可选：接入本地 Spark-X2.5-4B 模型
 
+> **平台说明**：`tools/setup_spark.py` 与便携 Python 脚本默认面向 **Windows x64**（拉取 `llama.cpp` Vulkan Windows 包）。macOS / Linux 或其他平台同样可以直接运行核心工作台（规则核对全平台通用），并在「本地模型设置」中手动连接任意本机 OpenAI 兼容服务（如 `llama-server`、Ollama、LM Studio 等）。
+
 如希望启用自然语言事实补充，可运行内置脚本自动准备并校验模型（仅准备阶段需要联网，下载完毕后全程离线）：
 
 ```powershell
